@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Typing Sound App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h2>⌨️ Typing Sound App</h2>
+
+  <input type="text" id="box" placeholder="Start typing..." />
+
+  <br><br>
+
+  <button onclick="setPack('mech')">Mechanical</button>
+  <button onclick="setPack('soft')">Soft</button>
+  <button onclick="toggleSound()">On/Off</button>
+
+  <br><br>
+
+  Volume:
+  <input type="range" id="volume" min="0" max="1" step="0.1" value="1">
+
+  <script src="renderer.js"></script>
+</body>
+</html>
